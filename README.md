@@ -22,7 +22,7 @@ Save [SKILL.md](SKILL.md) as `view-source-code/SKILL.md` in your agent's global 
 
 Optionally add this to your global `AGENTS.md`:
 
-> Use the `view-source-code` skill as your primary way to learn how to use a library or tool, or understand its implementation, whenever you can access and clone its repository. Fallback to context7 MCP when otherwise.
+> Use the `view-source-code` skill as your primary way to learn how to use a library or tool, or understand its implementation, whenever you can access and clone its repository.
 
 ## Quickstart
 
