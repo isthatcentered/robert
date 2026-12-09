@@ -7,7 +7,7 @@ Documentation gets out of date, source code does not. Robert makes it easy to ma
 
 ## Install
 
-Install [Go](https://go.dev/dl/) (the version in `go.mod` or newer) and Git, then run:
+Install [Go](https://go.dev/dl/) and Git, then run:
 
 ```sh
 go install github.com/isthatcentered/robert/cmd/robert@latest
